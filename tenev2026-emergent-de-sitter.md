@@ -6,12 +6,12 @@
 |---|---|
 | **Store** | public-portfolio |
 | **Publication** | Preprint, Zenodo, 2026 |
-| **Published** | 2026-07-28 (Zenodo v1); this version 2026-11-22 (Zenodo v4) |
-| **DOI / URL** | https://doi.org/10.5281/zenodo.21652255 — concept DOI, cite this one for all versions; this version is 10.5281/zenodo.24436180 |
+| **Published** | 2026-07-28 (Zenodo v1); this version 2026-12-02 (Zenodo v5) |
+| **DOI / URL** | https://doi.org/10.5281/zenodo.21652255 — concept DOI, cite this one for all versions; this version is 10.5281/zenodo.24763217 |
 | **Licence** | CC BY 4.0 |
 | **Earlier title** | Versions 1 and 2 were titled "Emergent de Sitter Expansion and Closed Topology from the Cosmic Fabric Model as an Open Thermodynamic System: Resolving the Negative Bulk Modulus Paradox" |
 | **Cite as** | T. G. Tenev, C. B. Ward, T. F. Tenev, and M. F. Horstemeyer, "Stability of an elastic space with negative bulk modulus: open-system growth, Friedmann expansion and a de Sitter floor," Zenodo, preprint, 2026, doi: 10.5281/zenodo.21652255. |
-| **Converted from** | research-workbench `expanding-cfm/expanding-cfm.md`, commit `d1e31e4` (v39) — the Markdown from which the deposited PDF was built |
+| **Converted from** | research-workbench `expanding-cfm/expanding-cfm.md`, commit `16503e7` (v40) — the Markdown from which the deposited PDF was built |
 
 ---
 
@@ -500,6 +500,7 @@ Observation determines the material combination $`|K_0| \varepsilon_{\text{res}}
 On the closed shell the curvature term keeps the matter-free rate slightly below $`H_{\text{dS}}`$, so the floor is the rate's late-time asymptote rather than a strict lower bound.
 Today the difference in $`H^2`$ is $`|\Omega_k|\ H_0^2`$, and Section 4.3 bounds $`|\Omega_k| \lesssim 10^{-3}`$.
 Because the curvature term belongs to the working geometry, a flat fabric has none, and no result of this section depends on it.
+The content's mean density holds whatever the constraint counts as mass.
 
 The full expansion history, with its radiation and matter eras and the transition to the floor, follows from the constraint of Equation 14.
 Matter does not act on the rate through the material constants.
@@ -577,7 +578,7 @@ On a closed shell, a bend is a slight departure from the round shape, and its fr
 The irrotational displacement moves in step with the bend, and the constraints give the amplitude the rate $`\dot\Xi = |\Omega_k|\ H\Xi`$, as Appendix B derives.
 A bend absent at nucleation therefore stays absent, and a congenital bend, one present since nucleation, keeps its fractional amplitude, which takes $`1.5\times10^{13}`$ years or more to change by one e-fold within the flatness bound of Section 4.3.
 A fabric that nucleates round stays round, with the rate of strain $`H g_{ij}`$, uniform and isotropic, so its expansion is self-similar, a homothety about the shell's center.
-Conversely, a fabric that is round today to within the isotropy bound of about $`10^{-5}`$ that Section 8.2 states was round to the same level when it nucleated.
+Conversely, if the expansion followed Equation 14 from nucleation onward, a fabric that is round today to within the isotropy bound of about $`10^{-5}`$ that Section 8.2 states was round to the same level when it nucleated.
 Section 10 draws this inference.
 
 For a fabric that is uniform and round, the closed configuration is therefore a centrosymmetric hyperspherical shell, which we call the *hypershell*.
@@ -637,7 +638,7 @@ The datum's energy of motion is geometric rather than a kinetic energy of mass, 
 
 The **Datum Energy corollary** defines datum energy as the energy that the growth lays in the datum, in every channel.
 That includes the rest energy $`u_0`$ of the part of the fabric that bears the shear load and the configurational energy of whatever overlay the exchange maintains in the fabric.
-The overlay comprises the arrangement classified below and any further configurational structure that the fabric holds.
+The overlay comprises the arrangement classified below and any further configurational structure that the exchange maintains.
 It also includes whatever residual strain the exchange holds, uniform or not, whether the local rate or a disturbance of the interface sets it.
 The energy that produces curvature is that of the deviations from the maintained state, the fabric's natural configuration together with that residual strain, and the maintained state itself is the reference for that energy.
 The spatial metric and the energy of motion depend instead on the strain measured with rulers, the strain of the fabric's actual configuration, which the constraints govern.
@@ -795,7 +796,7 @@ Second, as Section 3.1 assumes, the gross turnover rate of the interface, attach
 Neither quantity is a further constant of the steady state of Equation 13, which $`|K_0|`$, $`\varepsilon_{\text{res}}^\ast`$ and $`\zeta`$ alone set, since the relaxation time is the ratio $`\zeta/|K_0|`$ of two of them.
 The gross turnover rate enters the steady state only through the mobility $`\mathcal{K}`$, which sets $`\zeta`$.
 The relaxation time sets the time scale of the re-laying of static fields in Section 6.1 and of the misfit's relaxation below, and the gross turnover rate matters once the interface's microphysical turnover is studied.
-The turnover re-lays the configurational overlay, the arrangement of the microstructure class and any further configurational structure that the fabric holds, far faster than the fabric grows.
+The turnover re-lays the configurational overlay, the arrangement of the microstructure class and any further configurational structure that the exchange maintains, far faster than the fabric grows.
 
 The balance also determines how a uniform state of the fabric, once present, evolves.
 Perturbations of the residual strain, $`\delta\varepsilon_{\text{res}}`$, are self-correcting.
@@ -818,7 +819,8 @@ The region that has grown more then holds more natural volume than its place adm
 The balance of Equation 12 therefore lays less there.
 The misfit relaxes at the rate $`1/\tau_\zeta`$ of Equation 19, at every wavelength.
 No growth perturbation grows, and the stability of this section covers both state variables, derived for the growth misfit and argued from the signs of the kinetics for the residual strain.
-Congenital structure in the fabric's volume therefore persists only in the shell's shape, as a bend, with the bound of about $`10^{-5}`$ that Section 8.2 states.
+Congenital structure in the volume that the exchange lays therefore persists only in the shell's shape, as a bend, with the bound of about $`10^{-5}`$ that Section 8.2 states.
+A structure that the growth lays once and that the exchange does not lay again lies outside this result.
 Shear structure frozen in at formation is a separate matter, since it belongs to the divergence-free motion on which the reservoir's traction acts, as Section 5.2 states.
 
 ## 7. The Reservoir and the Exchange
@@ -1126,7 +1128,7 @@ Uniform nucleation thus follows from observation rather than from an assumption 
 Once the fabric has formed, the open system reproduces the standard model at the scale of the continuum.
 In the ideal-reservoir limit every new element joins the fabric in the same state, and the floor takes the place of the standard model's $`\Lambda`$ component, as Section 9.2 states.
 Beneath that uniform history, the gross turnover of Section 3.1 re-lays material at every point of space at a rate far above the net growth.
-The fabric's continuum state stays fixed, while the arrangement of its material is continually renewed from a supply outside physical space.
+The fabric's continuum state stays fixed, while the arrangement that the exchange maintains is continually renewed from a supply outside physical space.
 Where that arrangement matters, at the scale of galaxies and at the scale of inclusions, the openness can become observable, and the next three paragraphs take up these two scales.
 
 Under the Background Datum postulate the background's acceleration exerts no force on inclusions beyond General Relativity's tidal term.
@@ -1140,8 +1142,8 @@ Such a dependence therefore adds no sustained growth keyed to the static field.
 It could set only the configurational state of the material that the turnover re-lays, which alters how the fabric transmits a static field.
 Any such change acts through the two Gauss laws of Section 3.2, and it keeps lensing and dynamics in step only if it acts on both alike.
 
-An earlier paper [48] attributed the dark-matter effect to an inherent structure of space, acting through the rate of clocks, without a mechanism that produces that structure.
-Modeling the interface kinetics explicitly, with the dependence on the strain gradient that the previous paragraph describes, could supply that mechanism and test it against rotation curves.
+An earlier paper [48] attributed the dark-matter effect to a static structure of space around galaxies, acting through the rate of clocks.
+Modeling the interface kinetics explicitly, with the dependence on the strain gradient that the previous paragraph describes, could instead derive the effect from the fabric's response and test it against rotation curves.
 
 The vanishing energy of a volumetric misfit at the signed modulus $`K_0 = -\tfrac{4}{3}\mu_0`$, which Section 6.1 shows, is a first step toward modeling discrete mass-energy as defects.
 Whether the energy a misfit delivers to the surrounding fabric can sustain the self-generated agitation posed in Section 5.4 is a quantitative question for later work on the dynamics of the deviations.

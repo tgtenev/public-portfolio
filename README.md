@@ -33,6 +33,7 @@ Each paper carries a **Document Metadata** block under its title giving the publ
 | [Avalanches and Self-Organized Criticality: The Idea, the Theory, and the Evidence](tenev2026-soc-review.md) | Zenodo, 2026 · [concept DOI](https://doi.org/10.5281/zenodo.22151213) · CC BY 4.0 |
 | [The Dark-Matter Effect in the Cosmic Fabric Model. I. A Derived Renewal Law for Galaxies, Its Field Theory, and Small-Scale Screening](tenev2026-dark-matter-effect-i.md) | Zenodo, 2026 · [concept DOI](https://doi.org/10.5281/zenodo.24533985) · CC BY 4.0 |
 | [The Dark-Matter Effect in the Cosmic Fabric Model. II. The Outer Limit of the Law for Galaxies and the Dark Mass Beyond It](tenev2026-dark-matter-effect-ii.md) | Zenodo, 2026 · [concept DOI](https://doi.org/10.5281/zenodo.25400260) · CC BY 4.0 |
+| [The Microwave Background and the Galaxies' Acoustic Ruler as One Created Initial State on a Young Cosmic Timeline](tenev2026-cmb-origin.md) | Zenodo, 2026 · [concept DOI](https://doi.org/10.5281/zenodo.25423497) · CC BY 4.0 |
 
 ## Dissertation
 

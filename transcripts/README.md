@@ -61,6 +61,7 @@ from the document of record.
 | [Avalanches and Self-Organized Criticality](../tenev2026-soc-review.md) | [tenev2026-soc-review.txt](tenev2026-soc-review.txt) |
 | [The Dark-Matter Effect in the Cosmic Fabric Model. I](../tenev2026-dark-matter-effect-i.md) | [tenev2026-dark-matter-effect-i.txt](tenev2026-dark-matter-effect-i.txt) |
 | [The Dark-Matter Effect in the Cosmic Fabric Model. II](../tenev2026-dark-matter-effect-ii.md) | [tenev2026-dark-matter-effect-ii.txt](tenev2026-dark-matter-effect-ii.txt) |
+| [The Microwave Background and the Galaxies' Acoustic Ruler](../tenev2026-cmb-origin.md) | [tenev2026-cmb-origin.txt](tenev2026-cmb-origin.txt) |
 
 ### Dissertation
 
